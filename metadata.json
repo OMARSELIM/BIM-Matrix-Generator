@@ -1,0 +1,5 @@
+{
+  "name": "BIM Matrix Generator",
+  "description": "AI-powered generator for BIM Responsibility Matrices (RACI), Model Ownership, and Zone Responsibility based on project parameters.",
+  "requestFramePermissions": []
+}
